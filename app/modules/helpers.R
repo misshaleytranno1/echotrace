@@ -1,36 +1,4 @@
-# helpers.R \u00b7 small shared UI/plot builders used across tabs.
-`%||%` <- function(a,b) if (is.null(a)||length(a)==0||(length(a)==1&&is.na(a))) b else a
 
-kpi_card <- function(value, label, accent = "#1d4ed8", icon = NULL)
-  div(class = "echo-kpi", style = sprintf("--kpi-accent:%s", accent),
-      if (!is.null(icon)) div(class = "echo-kpi-ic", HTML(as.character(icon_html(icon)))),
-      div(class = "echo-kpi-body",
-          div(class = "echo-kpi-val", value), div(class = "echo-kpi-lab", label)))
-
-filt_select <- function(id, label, choices, multiple = TRUE)
-  selectizeInput(id, label, choices = choices, multiple = multiple, width = "100%",
-                 options = list(placeholder = paste("All", tolower(label)),
-                                dropdownParent = "body"))
-
-empty_note <- function(msg) div(class = "echo-empty", msg)
-
-# apply the shared department/team/person/date filter to an events data.table
-apply_filter <- function(ev, f) {
-  d <- ev
-  if (length(f$dept))   d <- d[actor_dept %in% f$dept | from_dept %in% f$dept]
-  if (length(f$team))   d <- d[actor_team %in% f$team | from_team %in% f$team]
-  if (length(f$person)) d <- d[actor_name %in% f$person | from_name %in% f$person | to_name %in% f$person]
-  if (length(f$hsa))    d <- d[actor_type %in% f$hsa]
-  if (!is.null(f$dts) && length(f$dts)==2 && all(!is.na(f$dts))) d <- d[ts >= f$dts[1] & ts <= f$dts[2]]
-  d
-}
-
-# build a (capped) named choice vector of chain ids for client-side selectize
-chain_choices <- function(d, cap = 800) {
-  ch <- d[, .N, by = chain_id][order(-N)]
-  if (nrow(ch) > cap) ch <- ch[1:cap]
-  setNames(ch$chain_id, sprintf("%s  (%d)", ch$chain_id, ch$N))
-}
 
 # render a data table showing ONLY columns that have at least one value here
 # (blank/all-NA columns are dropped, so each tab shows how its rows were derived)
