@@ -1,25 +1,4 @@
-# mod_pattern.R · TAB: Event Pattern.
-# Compares two incident campaigns side by side (Incident A vs Incident B).
-# Both pickers are locked to the 3 incident chains — no Normal/baseline, no storm.
-# All visuals (layout, D3 nets, plotly charts, flow chips, table) preserved exactly
-# from the original; only the chain-type selector is removed.
-RED  <- "#dc2626"
-BLUE <- "#2563eb"
 
-.side_ui <- function(ns, col, accent, title) {
-  card(class = "echo-side", style = sprintf("border-top:5px solid %s", accent),
-    card_header(title),
-    selectizeInput(ns(paste0(col,"_id")), "Campaign", choices = NULL, width = "100%"),
-    h6("Pattern 1 \u00b7 word count vs size hint"),
-    plotlyOutput(ns(paste0(col,"_p1")), height = "210px"),
-    h6("Pattern 2 \u00b7 interactive relay dots (size = spread, drag me, hover for arrows)"),
-    div(id = paste0("pat_", col, "_net"), class = "echo-d3", style = "height:310px;position:relative;"),
-    h6("Pattern 3 \u00b7 who relays to whom (files they touch)"),
-    uiOutput(ns(paste0(col,"_flow"))),
-    plotlyOutput(ns(paste0(col,"_resp")), height = "230px"),
-    h6("How these rows were derived"),
-    DTOutput(ns(paste0(col,"_tbl"))))
-}
 
 mod_pattern_ui <- function(id) {
   ns <- NS(id)
