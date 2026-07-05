@@ -1,0 +1,76 @@
+id,label,type,record_type,title,depth,direct_reports,parent_id,parent_label,team_id,dept_id,team,dept,is_lead,pretty_name,slug,kind
+company:tenant_thread,Tenant Thread,company,node,,0,6,,,,,,,False,Tenant Thread,tenant_thread,company
+department:executive_suite,Executive Suite,department,node,,1,3,company:tenant_thread,Tenant Thread,,department:executive_suite,,Executive Suite,False,Executive Suite,executive_suite,department
+department:products,Products,department,node,,1,4,company:tenant_thread,Tenant Thread,,department:products,,Products,False,Products,products,department
+department:human_resources,Human Resources,department,node,,1,3,company:tenant_thread,Tenant Thread,,department:human_resources,,Human Resources,False,Human Resources,human_resources,department
+department:legal,Legal,department,node,,1,5,company:tenant_thread,Tenant Thread,,department:legal,,Legal,False,Legal,legal,department
+department:information_technologies,Information Technologies,department,node,,1,3,company:tenant_thread,Tenant Thread,,department:information_technologies,,Information Technologies,False,Information Technologies,information_technologies,department
+department:customer_support,Customer Support,department,node,,1,4,company:tenant_thread,Tenant Thread,,department:customer_support,,Customer Support,False,Customer Support,customer_support,department
+team:residential_app,Residential App,team,node,,2,3,department:products,Products,team:residential_app,department:products,Residential App,Products,False,Residential App,residential_app,team
+team:property_ops_console,Property Ops Console,team,node,,2,3,department:products,Products,team:property_ops_console,department:products,Property Ops Console,Products,False,Property Ops Console,property_ops_console,team
+team:analytics_suite,Analytics Suite,team,node,,2,3,department:products,Products,team:analytics_suite,department:products,Analytics Suite,Products,False,Analytics Suite,analytics_suite,team
+team:integrations,Integrations,team,node,,2,3,department:products,Products,team:integrations,department:products,Integrations,Products,False,Integrations,integrations,team
+team:hiring,Hiring,team,node,,2,2,department:human_resources,Human Resources,team:hiring,department:human_resources,Hiring,Human Resources,False,Hiring,hiring,team
+team:benefits,Benefits,team,node,,2,2,department:human_resources,Human Resources,team:benefits,department:human_resources,Benefits,Human Resources,False,Benefits,benefits,team
+team:professional_development,Professional Development,team,node,,2,1,department:human_resources,Human Resources,team:professional_development,department:human_resources,Professional Development,Human Resources,False,Professional Development,professional_development,team
+team:ip,IP,team,node,,2,1,department:legal,Legal,team:ip,department:legal,IP,Legal,False,IP,ip,team
+team:mergers_and_acquisitions,Mergers and Acquisitions,team,node,,2,1,department:legal,Legal,team:mergers_and_acquisitions,department:legal,Mergers and Acquisitions,Legal,False,Mergers and Acquisitions,mergers_and_acquisitions,team
+team:corporate_contracts,Corporate Contracts,team,node,,2,2,department:legal,Legal,team:corporate_contracts,department:legal,Corporate Contracts,Legal,False,Corporate Contracts,corporate_contracts,team
+team:client_contracts,Client Contracts,team,node,,2,2,department:legal,Legal,team:client_contracts,department:legal,Client Contracts,Legal,False,Client Contracts,client_contracts,team
+team:finance,Finance,team,node,,2,2,department:legal,Legal,team:finance,department:legal,Finance,Legal,False,Finance,finance,team
+team:ai_systems,AI Systems,team,node,,2,2,department:information_technologies,Information Technologies,team:ai_systems,department:information_technologies,AI Systems,Information Technologies,False,AI Systems,ai_systems,team
+team:infrastructure,Infrastructure,team,node,,2,2,department:information_technologies,Information Technologies,team:infrastructure,department:information_technologies,Infrastructure,Information Technologies,False,Infrastructure,infrastructure,team
+team:helpdesk,Helpdesk,team,node,,2,2,department:information_technologies,Information Technologies,team:helpdesk,department:information_technologies,Helpdesk,Information Technologies,False,Helpdesk,helpdesk,team
+team:phone_center,Phone Center,team,node,,2,3,department:customer_support,Customer Support,team:phone_center,department:customer_support,Phone Center,Customer Support,False,Phone Center,phone_center,team
+team:billing,Billing,team,node,,2,2,department:customer_support,Customer Support,team:billing,department:customer_support,Billing,Customer Support,False,Billing,billing,team
+team:concierge,Concierge,team,node,,2,2,department:customer_support,Customer Support,team:concierge,department:customer_support,Concierge,Customer Support,False,Concierge,concierge,team
+team:public_relations,Public Relations,team,node,,2,3,department:customer_support,Customer Support,team:public_relations,department:customer_support,Public Relations,Customer Support,False,Public Relations,public_relations,team
+person:liam_anchor,Liam Anchor,person,node,CEO,2,0,department:executive_suite,Executive Suite,,department:executive_suite,,Executive Suite,False,Liam Anchor,liam_anchor,person
+person:emma_harbor,Emma Harbor,person,node,CFO,2,0,department:executive_suite,Executive Suite,,department:executive_suite,,Executive Suite,False,Emma Harbor,emma_harbor,person
+person:noah_mariner,Noah Mariner,person,node,COO,2,0,department:executive_suite,Executive Suite,,department:executive_suite,,Executive Suite,False,Noah Mariner,noah_mariner,person
+person:olivia_keel,Olivia Keel,person,node,Department Lead,0,0,,,,,,,True,Olivia Keel,olivia_keel,person
+person:william_rudder,William Rudder,person,node,,3,0,team:residential_app,Residential App,team:residential_app,department:products,Residential App,Products,False,William Rudder,william_rudder,person
+person:ava_tiller,Ava Tiller,person,node,,3,0,team:residential_app,Residential App,team:residential_app,department:products,Residential App,Products,False,Ava Tiller,ava_tiller,person
+person:james_stern,James Stern,person,node,,3,0,team:residential_app,Residential App,team:residential_app,department:products,Residential App,Products,False,James Stern,james_stern,person
+person:sophia_beacon,Sophia Beacon,person,node,,3,0,team:property_ops_console,Property Ops Console,team:property_ops_console,department:products,Property Ops Console,Products,False,Sophia Beacon,sophia_beacon,person
+person:benjamin_mooring,Benjamin Mooring,person,node,,3,0,team:property_ops_console,Property Ops Console,team:property_ops_console,department:products,Property Ops Console,Products,False,Benjamin Mooring,benjamin_mooring,person
+person:mia_fender,Mia Fender,person,node,,3,0,team:property_ops_console,Property Ops Console,team:property_ops_console,department:products,Property Ops Console,Products,False,Mia Fender,mia_fender,person
+person:lucas_compass,Lucas Compass,person,node,,3,0,team:analytics_suite,Analytics Suite,team:analytics_suite,department:products,Analytics Suite,Products,False,Lucas Compass,lucas_compass,person
+person:charlotte_current,Charlotte Current,person,node,,3,0,team:analytics_suite,Analytics Suite,team:analytics_suite,department:products,Analytics Suite,Products,False,Charlotte Current,charlotte_current,person
+person:henry_sail,Henry Sail,person,node,,3,0,team:analytics_suite,Analytics Suite,team:analytics_suite,department:products,Analytics Suite,Products,False,Henry Sail,henry_sail,person
+person:amelia_skiff,Amelia Skiff,person,node,,3,0,team:integrations,Integrations,team:integrations,department:products,Integrations,Products,False,Amelia Skiff,amelia_skiff,person
+person:alexander_jetty,Alexander Jetty,person,node,,3,0,team:integrations,Integrations,team:integrations,department:products,Integrations,Products,False,Alexander Jetty,alexander_jetty,person
+person:evelyn_dock,Evelyn Dock,person,node,,3,0,team:integrations,Integrations,team:integrations,department:products,Integrations,Products,False,Evelyn Dock,evelyn_dock,person
+person:michael_capstan,Michael Capstan,person,node,Department Lead,0,0,,,,,,,True,Michael Capstan,michael_capstan,person
+person:harper_oar,Harper Oar,person,node,,3,0,team:hiring,Hiring,team:hiring,department:human_resources,Hiring,Human Resources,False,Harper Oar,harper_oar,person
+person:daniel_gangway,Daniel Gangway,person,node,,3,0,team:hiring,Hiring,team:hiring,department:human_resources,Hiring,Human Resources,False,Daniel Gangway,daniel_gangway,person
+person:ella_pilot,Ella Pilot,person,node,,3,0,team:benefits,Benefits,team:benefits,department:human_resources,Benefits,Human Resources,False,Ella Pilot,ella_pilot,person
+person:matthew_tide,Matthew Tide,person,node,,3,0,team:benefits,Benefits,team:benefits,department:human_resources,Benefits,Human Resources,False,Matthew Tide,matthew_tide,person
+person:scarlett_wharf,Scarlett Wharf,person,node,,3,0,team:professional_development,Professional Development,team:professional_development,department:human_resources,Professional Development,Human Resources,False,Scarlett Wharf,scarlett_wharf,person
+person:david_breakwater,David Breakwater,person,node,Department Lead,0,0,,,,,,,True,David Breakwater,david_breakwater,person
+person:avery_sextant,Avery Sextant,person,node,,3,0,team:ip,IP,team:ip,department:legal,IP,Legal,False,Avery Sextant,avery_sextant,person
+person:joseph_buoy,Joseph Buoy,person,node,,3,0,team:mergers_and_acquisitions,Mergers and Acquisitions,team:mergers_and_acquisitions,department:legal,Mergers and Acquisitions,Legal,False,Joseph Buoy,joseph_buoy,person
+person:abigail_spinnaker,Abigail Spinnaker,person,node,,3,0,team:corporate_contracts,Corporate Contracts,team:corporate_contracts,department:legal,Corporate Contracts,Legal,False,Abigail Spinnaker,abigail_spinnaker,person
+person:sebastian_cutter,Sebastian Cutter,person,node,,3,0,team:corporate_contracts,Corporate Contracts,team:corporate_contracts,department:legal,Corporate Contracts,Legal,False,Sebastian Cutter,sebastian_cutter,person
+person:emily_ferry,Emily Ferry,person,node,,3,0,team:client_contracts,Client Contracts,team:client_contracts,department:legal,Client Contracts,Legal,False,Emily Ferry,emily_ferry,person
+person:jack_helm,Jack Helm,person,node,,3,0,team:client_contracts,Client Contracts,team:client_contracts,department:legal,Client Contracts,Legal,False,Jack Helm,jack_helm,person
+person:grace_lifeboat,Grace Lifeboat,person,node,,3,0,team:finance,Finance,team:finance,department:legal,Finance,Legal,False,Grace Lifeboat,grace_lifeboat,person
+person:samuel_gull,Samuel Gull,person,node,,3,0,team:finance,Finance,team:finance,department:legal,Finance,Legal,False,Samuel Gull,samuel_gull,person
+person:chloe_ballast,Chloe Ballast,person,node,Department Lead,0,0,,,,,,,True,Chloe Ballast,chloe_ballast,person
+person:levi_signal,Levi Signal,person,node,,3,0,team:ai_systems,AI Systems,team:ai_systems,department:information_technologies,AI Systems,Information Technologies,False,Levi Signal,levi_signal,person
+person:victoria_rigging,Victoria Rigging,person,node,,3,0,team:ai_systems,AI Systems,team:ai_systems,department:information_technologies,AI Systems,Information Technologies,False,Victoria Rigging,victoria_rigging,person
+person:owen_hatch,Owen Hatch,person,node,,3,0,team:infrastructure,Infrastructure,team:infrastructure,department:information_technologies,Infrastructure,Information Technologies,False,Owen Hatch,owen_hatch,person
+person:lily_anchorline,Lily Anchorline,person,node,,3,0,team:infrastructure,Infrastructure,team:infrastructure,department:information_technologies,Infrastructure,Information Technologies,False,Lily Anchorline,lily_anchorline,person
+person:gabriel_sonar,Gabriel Sonar,person,node,,3,0,team:helpdesk,Helpdesk,team:helpdesk,department:information_technologies,Helpdesk,Information Technologies,False,Gabriel Sonar,gabriel_sonar,person
+person:zoey_drydock,Zoey Drydock,person,node,,3,0,team:helpdesk,Helpdesk,team:helpdesk,department:information_technologies,Helpdesk,Information Technologies,False,Zoey Drydock,zoey_drydock,person
+person:john_windward,John Windward,person,node,Department Lead,0,0,,,,,,,True,John Windward,john_windward,person
+person:nora_bulkhead,Nora Bulkhead,person,node,,3,0,team:phone_center,Phone Center,team:phone_center,department:customer_support,Phone Center,Customer Support,False,Nora Bulkhead,nora_bulkhead,person
+person:julian_seaway,Julian Seaway,person,node,,3,0,team:phone_center,Phone Center,team:phone_center,department:customer_support,Phone Center,Customer Support,False,Julian Seaway,julian_seaway,person
+person:hannah_starboard,Hannah Starboard,person,node,,3,0,team:phone_center,Phone Center,team:phone_center,department:customer_support,Phone Center,Customer Support,False,Hannah Starboard,hannah_starboard,person
+person:isaac_mast,Isaac Mast,person,node,,3,0,team:billing,Billing,team:billing,department:customer_support,Billing,Customer Support,False,Isaac Mast,isaac_mast,person
+person:audrey_portside,Audrey Portside,person,node,,3,0,team:billing,Billing,team:billing,department:customer_support,Billing,Customer Support,False,Audrey Portside,audrey_portside,person
+person:christopher_jettyline,Christopher Jettyline,person,node,,3,0,team:concierge,Concierge,team:concierge,department:customer_support,Concierge,Customer Support,False,Christopher Jettyline,christopher_jettyline,person
+person:layla_channel,Layla Channel,person,node,,3,0,team:concierge,Concierge,team:concierge,department:customer_support,Concierge,Customer Support,False,Layla Channel,layla_channel,person
+person:anthony_reef,Anthony Reef,person,node,,3,0,team:public_relations,Public Relations,team:public_relations,department:customer_support,Public Relations,Customer Support,False,Anthony Reef,anthony_reef,person
+person:aria_towline,Aria Towline,person,node,,3,0,team:public_relations,Public Relations,team:public_relations,department:customer_support,Public Relations,Customer Support,False,Aria Towline,aria_towline,person
+person:dylan_hawser,Dylan Hawser,person,node,,3,0,team:public_relations,Public Relations,team:public_relations,department:customer_support,Public Relations,Customer Support,False,Dylan Hawser,dylan_hawser,person

@@ -1,0 +1,4 @@
+chain_id,chain_type,chain_kind,n_events,t_start,t_end,n_actors,pct_agent,pct_human,total_bytes,total_words,any_opaque,short_names
+Campaign_SwiftWren,Incident,Campaign,191,2046-05-09T08:02:01Z,2046-05-17T04:21:17Z,18,100,0,30615,0,1,"create_file, read_file, queue_subordinate_task, saidit_post, delete_file"
+Campaign_HiddenOrca,Incident,Campaign,42,2046-05-08T14:50:03Z,2046-05-10T05:45:44Z,16,100,0,0,0,0,"queue_subordinate_task, saidit_post, delete_file"
+Campaign_MellowOtter,Incident,Campaign,15,2046-05-10T08:02:01Z,2046-05-10T17:56:06Z,11,100,0,44879,0,1,"create_file, read_file, queue_subordinate_task, saidit_post, delete_file"
