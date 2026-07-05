@@ -1,22 +1,4 @@
-# ui.R · EchoTrace: 6 tabs (Activity Mapping removed). Incidents-only build.
-# nav_panel value= is set explicitly so nav_select() in server code can target
-# each tab reliably regardless of the icon SVG in the label.
-ui <- page_navbar(
-  title = tags$span(class = "echo-brand",
-    HTML('<svg class="echo-logo" viewBox="0 0 84 84" aria-hidden="true"><circle cx="34" cy="34" r="30" fill="#0b1220" stroke="#0ea5b7" stroke-width="4"/><g stroke="#9aa6b8" stroke-width="2.6" fill="none"><path d="M34 18 V26 M34 26 H22 M34 26 H46 M22 26 V34 M46 26 V34"/></g><circle cx="34" cy="16" r="5.5" fill="#cbd5e1"/><circle cx="22" cy="38" r="5.5" fill="#7c8aa0"/><circle cx="46" cy="38" r="6.5" fill="#e11d48"/><line x1="56" y1="56" x2="74" y2="74" stroke="#0ea5b7" stroke-width="7" stroke-linecap="round"/></svg>'),
-    tags$span(class = "echo-word", HTML('Echo<b>Trace</b>'))),
-  theme = ECHO_THEME, fillable = FALSE, id = "nav",
-  header = tags$head(
-    tags$script(src = "d3.min.js"), tags$script(src = "echo.js"),
-    tags$link(rel = "stylesheet", href = "styles.css"),
-    tags$script(HTML(paste(
-        "document.addEventListener('shiny:connected',function(){[500,1500,3000].forEach(function(t){setTimeout(function(){window.dispatchEvent(new Event('resize'));},t);});});",
-        "function echoRedraw(){window.dispatchEvent(new Event('resize'));if(window.Plotly){document.querySelectorAll('.js-plotly-plot').forEach(function(g){try{Plotly.Plots.resize(g);}catch(e){}});}}",
-        "document.addEventListener('shown.bs.tab',function(){setTimeout(echoRedraw,60);setTimeout(echoRedraw,260);});",
-        "document.addEventListener('click',function(e){if(e.target&&e.target.closest&&e.target.closest('.nav-link')){setTimeout(echoRedraw,120);setTimeout(echoRedraw,400);}});",
-        sep="\n"))),
-    tags$script(HTML("$(document).on('shiny:value', function(){setTimeout(function(){window.dispatchEvent(new Event('resize'));},80);});"))
-  ),
+
 
   sidebar = sidebar(
     width = 300, title = "Filters", open = "always",
